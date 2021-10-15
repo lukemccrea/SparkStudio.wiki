@@ -1,0 +1,2 @@
+# Spark Code
+Welcome to the Spark Code wiki! Here you can write and find tutorials or anything else for Spark Code. Please make sure all posts are relevant.
